@@ -18,15 +18,24 @@ Below are the current set of basic shape functions in genartlayers.
 ```javascript
 drawRect(x, y, width, height, lineWidth, hue, saturation, lightness, alpha, fillMode)
 ```
+
+***
+
 ### Circle
 ```javascript
 drawCircle(x, y, radius, lineWidth, hue, saturation, lightness, alpha, fillMode)
 ```
+
+***
+
 ### Ellipse
 ```javascript
 drawEllipse(x, y, radX, radY, rotation, lineWidth, hue, sat, lit, alpha, fillMode)
 ```
 rotation is in radians.
+
+***
+
 ### Path
 ```javascript
 drawPath(path, lineWidth, hue, saturation, lightness, alpha, fillMode, close)
@@ -34,18 +43,29 @@ drawPath(path, lineWidth, hue, saturation, lightness, alpha, fillMode, close)
 close is a 0 or 1 value, 1 being close and 0 being do not close.
 
 path is of the form [ [x1,y1], [x2,y2], ... , [xN,yN] ]
+
+***
+
 ### Arc
 ```javascript
 drawArc(x, y, radX, radY, rotation, startAngle, endAngle, lineWidth, hue, sat, lit, alpha, fillMode) 
 ```
-startAngle and endAngle are in radians.
+rotation, startAngle, and endAngle are in radians.
+
+***
+
 ### Text
 ```javascript
 drawText(text, x, y, fontSize, hue, sat, lit)
 ```
 fontSize is in normalized units.
+
+***
+
 ```javascript
 drawTextPix(text, x, y, fontSizePix, hue, sat, lit)
 ```
 fontSize is in pixels (px).
+
+***
 
