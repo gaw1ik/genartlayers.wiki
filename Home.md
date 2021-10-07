@@ -39,7 +39,7 @@ Generally speaking, you should declare local variables using var as follows. Thi
 ***
 
  
-## Saving Algorithms and Projects
+# Saving Algorithms and Projects
 After you make changes to your code, hit the SaveCode button to implement them. Make sure you give your code a unique name in the text field above the editors. The layer that the code is on should redraw immediately unless there's an error in your code. Pro-tip: open your browser's console (ctrl+shift+i) to debug while you code. The browser console is awesome, and it's where everyone debugs Javascript.
 
 *You should also save your projects.* A project is a collection of all the layers, algorithms, and parameter values that you have defined for a particular generative art piece. To save a project, give it a name in the text field located top-left next to "Project:" and hit Save. When you return to genartlayers, type in your project's name and hit Open.
@@ -49,7 +49,7 @@ Genartlayers uses your browser's local storage, so as long as you're accessing g
 
 ***
 
-## Exporting images
+# Exporting images
 I will add some buttons for this later, but for now, if you want to export an image of your piece type exportImg(width, dpi) into your browser's console and hit enter. "width" is the desired width of the image in inches and dpi is the desired resolution of the image in dots per inch. Genartlayers will infer the height of the image based on the ratio of the artboard defined in the document properties.
 
 If you want a metric equivalent, hit me up! What do y'all use? Dots per cm?
@@ -63,7 +63,7 @@ Your browser should prompt you to download your image.
 
 ***
 
-## Advanced features
+# Advanced features
 Coming soon.
 
 
