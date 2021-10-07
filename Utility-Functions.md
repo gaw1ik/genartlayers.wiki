@@ -65,7 +65,7 @@ Returns a randomly chosen value from an array.
 ***
 
 
-### Conversion utilities:
+## Conversion utilities:
 ```javascript
  deg2rad(thetaD)
 ```
@@ -80,7 +80,7 @@ Converts the value thetaR (which is assumed to be in radians) to the equivalent 
  
 ***
 
-### Interpolation and Bezier Functions:
+## Interpolation and Bezier Functions:
 
  ```javascript
 [x, y] = lin(  t, [x1,y1], [x2,y2] )
