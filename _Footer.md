@@ -1,3 +1,3 @@
-Please feel free to DM me on @genartlayers on instagram at any time if you have any questions about how to do something in this application. I am here to answer your questions!
+Please feel free to DM me on @genartlayers on Instagram at any time if you have questions, you spot a bug, you have a feature request, etc. I am here to help!
 
 -Brian
