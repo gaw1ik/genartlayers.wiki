@@ -1,3 +1,5 @@
+Check out the side bar on the right if you're looking for the basic shape functions or parameter classes.
+
 # Intro
 Genartlayers is an app which brings the modern digital art application experience to generative art. Genartlayers transforms your web browser into a generative art powerhouse, providing an environment for coding and manipulating your own generative art algorithms with the modern utilities of a digital art program. 
 
